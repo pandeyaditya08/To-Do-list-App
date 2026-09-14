@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body{
+    background-color: var(--color-red-100) /* oklch(88.5% 0.062 18.334) */;
+}
